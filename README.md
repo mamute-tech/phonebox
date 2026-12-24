@@ -17,7 +17,10 @@ Community pages and tools for [PhoneBox](https://github.com/ersinkoc/phonebox), 
 Tested with PhoneBox 0.13.0, Proxmox VE 9.3 and Windows 11.
 
 - **Tested:** reading three standalone servers, sending the data to PhoneBox, and the errors (wrong token, wrong certificate, server not answering).
-- **Not tested yet:** the guided setup from start to finish, a real Proxmox cluster, and the display on a physical tablet (the pictures come from a desktop browser, with made-up data).
+- **Tested on a real tablet:** the display, on Android 9 at 1280 × 800 with three nodes, using the near-identical private version this page comes from.
+- **Not tested yet:** the guided setup from start to finish, and a real Proxmox cluster.
+
+The pictures come from a desktop browser, with made-up data.
 
 Reports are welcome in the issues. Never paste a token there.
 

@@ -17,7 +17,10 @@ Pages et outils pour [PhoneBox](https://github.com/ersinkoc/phonebox), l'applica
 Testé avec PhoneBox 0.13.0, Proxmox VE 9.3 et Windows 11.
 
 - **Testé :** la lecture de trois serveurs indépendants, l'envoi des données à PhoneBox et les erreurs (mauvais jeton, mauvais certificat, serveur qui ne répond pas).
-- **Pas encore testé :** l'installation guidée du début à la fin, un vrai cluster Proxmox et l'affichage sur une tablette réelle (les captures viennent d'un navigateur de bureau, avec des données fictives).
+- **Testé sur une vraie tablette :** l'affichage, sous Android 9 en 1280 × 800 avec trois nœuds, avec la version privée presque identique dont cette page est issue.
+- **Pas encore testé :** l'installation guidée du début à la fin et un vrai cluster Proxmox.
+
+Les captures viennent d'un navigateur de bureau, avec des données fictives.
 
 Vos retours sont bienvenus dans les tickets (*issues*). N'y collez jamais un jeton.
 
