@@ -1,0 +1,5 @@
+# Local settings and secrets never belong here
+settings.xml
+*.clixml
+.vscode/
+__pycache__/
